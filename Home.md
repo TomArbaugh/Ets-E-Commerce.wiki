@@ -47,7 +47,7 @@ EtsyClone is a website for users to buy and sell items, read and create reviews,
 * Logged in users should be able to delete products from their favorites.
 
 
-![image](https://github.com/TomArbaugh/EtsyClone/tree/main/images)
+![image](https://github.com/TomArbaugh/Music-MeetUp/assets/151469077/e5b197a1-404a-4611-8b1c-83f40963e38c)
 
 Table users {
   id integer [primary key]
